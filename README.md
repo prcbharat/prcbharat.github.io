@@ -7,7 +7,7 @@ Official open technical documentation published by **[Phone Repair Centre](https
 - **[PlayStation 5 & PS4 Console Lab](https://www.prcrepair.com.au/ps5-repair)**: HDMI 2.1 ($139), Dust Clean ($66), Liquid Metal Renewal ($99), PSU ($149) & BLOD Diagnostics
 - **[Xbox Series X/S & One Console Lab](https://www.prcrepair.com.au/xbox-repair)**: HDMI 2.1 ($139), Overheating Clean ($66-$99), Power Supply ($149) & E100 Error Triage
 - **[Contactless TMR Controller Stick Drift](https://www.prcrepair.com.au/controller-repair)**: PS5 DualSense, DualSense Edge, PS4, Xbox Series X/S & Elite 2 ($39 One / $55 Both Sticks)
-- **[All 19 Smartphone, Tablet & Laptop Brands](https://www.prcrepair.com.au/brands)**: iPhone 18-11, Samsung S26-S21/Fold/Flip, iPad, MacBook, Pixel, OPPO, OnePlus, Motorola, Xiaomi, Asus, Surface & ATID
+- **[All 19 Smartphone, Tablet & Laptop Brands](https://www.prcrepair.com.au/brands)**: iPhone 18 Pro/Pro Max & 17-11, Samsung S26-S21/Fold/Flip, iPad, MacBook, Pixel, OPPO, OnePlus, Motorola, Xiaomi, Asus, Surface & ATID
 - **[iPhone Screen & Battery Express Bench](https://www.prcrepair.com.au/fix-iphone-screen)**: 30-45 min iPhone screen replacement (from $89 AUD) & zero-cycle battery renewal (from $79 AUD)
 - **[Laptop, MacBook & Surface Lab](https://www.prcrepair.com.au/laptop-repairs)**: MacBook Air/Pro M4-M1 displays, batteries, 20V USB-C CD3217 logic boards & Windows laptops
 - **[Level-4 Motherboard Microsoldering](https://www.prcrepair.com.au/microsoldering)**: Stereomicroscope BGA IC reballing, FPC connectors, torn trace reconstruction & short isolation (from $149 AUD)
