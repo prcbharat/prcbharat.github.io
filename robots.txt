@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://prcbharat.github.io/sitemap.xml
